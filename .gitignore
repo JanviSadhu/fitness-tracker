@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Environment files (NEVER upload these!)
+.env
+
+# Build files
+client/build/
+
+# Logs
+*.log
